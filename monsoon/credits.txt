@@ -1,0 +1,85 @@
+SARPRAJ • The Drowned City
+
+Forest by rhfqcntrkf
+https://sketchfab.com/3d-models/forest-9153c2b370934758bf14c395abe36b27
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Ground, shrub, bough and fern textures extracted from the supplied Forest GLB, converted to WebP and used on new terrain and foliage geometry. No endorsement is implied.
+
+The creator supplied the Meshy city diorama (remeshed for the skyline), redwood reference plates (bark crop and title), forest_002 archive (ground and tree cutouts), and existing Sarpraj, Meshy character and architectural models. Check redistribution rights for supplied files before commercial distribution.
+Hindi dialogue and game sound design generated with OpenAI Sound. The story and game are fictional.
+
+Wet earth, forest floor and willow bark adapted from Poly Haven diffuse and OpenGL normal maps. CC0, https://polyhaven.com/license
+https://polyhaven.com/a/brown_mud_03
+https://polyhaven.com/a/forest_ground_04
+https://polyhaven.com/a/bark_willow
+The forest chapter's humanoid motion was retargeted from creator-supplied rig animations.
+
+Tiger: "Running Tiger" by Amil (francescolima74)
+https://sketchfab.com/3d-models/running-tiger-fc2c7fd74dd04e39935803b884c77258
+Wolf: "Animated Wolf Scene" by Roo
+https://sketchfab.com/3d-models/animated-wolf-scene-5d55506494e5460eaadf04370e07cd5c
+Both Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+Changes: scaled, textures reduced, joints merged onto the game's skeleton, new animation; the wolf's separate mane pieces were left out. No endorsement is implied.
+Elephant: "Elephant CYCLE" by exegetpro
+https://sketchfab.com/3d-models/elephant-cycle-50e17ba5c2dc4e3d9ed0effc7d2f9fd5
+Crocodile: "Crocodile" by rafaelrafi
+https://sketchfab.com/3d-models/crocodile-2b7c0624091a4e7793e7b4748a61795c
+Both Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+Changes: scaled, textures merged and recoloured, elephant joints merged onto the game's skeleton, crocodile jaw made to open, new animation. No endorsement is implied.
+
+Coconut palm: "Coconut Palm" by evolveduk
+https://sketchfab.com/3d-models/coconut-palm-26e787f2ff2e4c0fb004c3b0210805a3
+Banyan: "Chinese Banyan (Ficus Microcarpa)" by Valery.Li
+https://sketchfab.com/3d-models/chinese-banyan-ficus-microcarpa-2a0dbcdf8f5d48f5ad79987c7a8170ce
+Both Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+Changes: scaled, simplified, textures reduced, some parts left out. No endorsement is implied.
+
+Wild Boar by Mint, CC0.
+https://mint.gg/free-3d-models/wild-boar
+Textures reduced for mobile. Custom runtime skin weights, rigs and animation.
+
+Additional movement was adapted for Sarpraj from the Carnegie Mellon University
+Graphics Lab Motion Capture Database, supported by NSF grant EIA-0196217.
+http://mocap.cs.cmu.edu/ • BVH conversions from https://github.com/una-dinosauria/cmu-mocap
+Clips 02_01, 02_03, 09_01, 127_22, 02_05, 135_04, 75_16 and 88_06.
+The animation bank contains selected pose samples remapped to the game's skeleton.
+
+Additional CC0 wildlife from Mint, with reduced textures and custom skinning
+https://mint.gg/free-3d-models/grizzly-bear
+https://mint.gg/free-3d-models/deer
+
+Hindi voices in public/voice synthesised with Chatterbox Multilingual by Resemble AI (MIT License)
+https://github.com/resemble-ai/chatterbox
+Each character's voice was set by a sample made with Kokoro-82M v1.0 (Apache License 2.0)
+https://huggingface.co/hexgrad/Kokoro-82M
+They are computer voices, not recordings or copies of any real person. The clips carry Resemble AI's inaudible watermark.
+
+Maa is adapted from the creator's own Indi City character "Carol", re-dressed for this game in a new blouse and saree.
+
+People: citizens, colleagues, police and attackers adapted from the Microsoft Rocketbox avatar library.
+Copyright (c) 2020 Microsoft Corporation, MIT License. https://github.com/microsoft/Microsoft-Rocketbox
+Faces were given new eyes, lids, mouths, teeth and tongues, and the bodies a new skeleton for this game.
+
+People's movement: the data used in this project was obtained from mocap.cs.cmu.edu.
+The database was created with funding from NSF EIA-0196217.
+
+The dream forest: tree shapes follow the method of ez-tree, Copyright (c) 2024 Daniel Greenheck, MIT License.
+https://github.com/dgreenheck/ez-tree
+Rocks, plants, bark, ground, furniture and surface scans from Poly Haven and ambientCG, CC0.
+https://polyhaven.com/license   https://docs.ambientcg.com/license/
+
+Crowd murmur (public/voice/murmur.mp3) mixed from many overlapping short extracts of the Hindi set of FLEURS,
+Google, Creative Commons Attribution 4.0 International. https://huggingface.co/datasets/google/fleurs
+https://creativecommons.org/licenses/by/4.0/   Filtered, overlapped and placed in space. No endorsement is implied.
+
+MIT License. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the
+Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of
+the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

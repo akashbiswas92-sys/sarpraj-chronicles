@@ -1,0 +1,3 @@
+Vehicles by the creator, from the game INDI-CITY (github.com/akashbiswas92-sys/INDI-CITY, tools/vehicles).
+Original work with invented makes. Each pack is "LVSV", a length, a JSON directory, then meshopt-encoded
+vertices (24 bytes) and indices for three levels of detail per vehicle.
